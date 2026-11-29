@@ -91,4 +91,4 @@ MINDQUEST is currently developed as an educational game prototype.
 
 ---
 
-**Built with Flutter **
+Built with Flutter
